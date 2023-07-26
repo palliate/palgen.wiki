@@ -1,0 +1,1 @@
+Wiki integration is currently not enabled. Please use the official documentation at [Palgen Docs](https://palgen.palliate.io/).
